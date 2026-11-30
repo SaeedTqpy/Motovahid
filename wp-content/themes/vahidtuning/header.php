@@ -6,6 +6,9 @@ defined( 'ABSPATH' ) || exit;
 <head>
 <meta charset="<?php bloginfo( 'charset' ); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<?php if ( is_front_page() ) : ?>
+<meta name="enamad" content="72186445" />
+<?php endif; ?>
 <script>document.documentElement.classList.add('nt-js');</script>
 <?php wp_head(); ?>
 </head>
